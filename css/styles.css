@@ -1,0 +1,75 @@
+/*  CSS reset and border box */
+
+* {
+    box-sizing: border-box;
+}
+
+h1 {
+    margin-top: 50px;
+}
+
+h2 {
+    margin-top: 10px;
+}
+
+h3 {
+    margin-top: 8px;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgba(221, 205, 149, 0.81);
+    margin: 15px;
+    padding: 15px 65px;
+}
+
+/* Links */
+
+ul a {
+    text-decoration: none;
+}
+
+a:link {
+    color: rgb(165, 19, 19);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:visited {
+    color: blueviolet;
+}
+
+a:hover {
+    color: rgb(55, 0, 255);
+}
+
+a:active {
+    color: black;
+}
+
+ul {
+    list-style-type: circle;
+    padding: 20px;
+}
+
+/* Homepage recipe list */
+
+.recipe-list {
+    background-color: rgb(237, 231, 204);
+    width: 300px;
+    display: block;
+    padding: 20px;
+    border-radius: 8px;
+    border: inset rgb(205, 104, 134);
+    margin-top: 10px;
+    box-shadow: 0px 6px 12px;
+}
+
+p {
+    max-width: 600px;
+}
+
+img {
+    border: solid 4px;
+    box-shadow: 0 8px 10px black;
+}
