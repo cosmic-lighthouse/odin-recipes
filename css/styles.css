@@ -17,8 +17,8 @@ h3 {
 }
 
 body {
-    font-family: 'Times New Roman', Times, serif;
-    background-color: rgba(221, 205, 149, 0.81);
+    font-family: Garamond, Georgia, 'Times New Roman';
+    background-color: #eee9db;
     margin: 15px;
     padding: 15px 65px;
 }
@@ -27,6 +27,11 @@ body {
 
 ul a {
     text-decoration: none;
+}
+
+.horizontal-list {
+    display: flex;
+    gap: 1.5rem;
 }
 
 a:link {
@@ -56,7 +61,7 @@ ul {
 
 .recipe-list {
     background-color: rgb(237, 231, 204);
-    width: 300px;
+    width: 400px;
     display: block;
     padding: 20px;
     border-radius: 8px;
